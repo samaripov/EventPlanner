@@ -1,9 +1,43 @@
-﻿@inherits LayoutComponentBase
+﻿@using EventPlanner.models
+@inherits LayoutComponentBase
 <div class="page">
     <main>
-        
+        <EditForm Model="@user" OnValidSubmit="@HandleUserSubmit">
+            <DataAnnotationsValidator />
+            <div>
+                <InputText 
+                    id="name"
+                    placeholder="Name"
+                    @bind-Value="@user.Name" />
+                <ValidationMessage For="@(() => user.Name)" />
+            </div>
+            <div>
+                <InputText 
+                    id="Email" 
+                    placeholder="Email"
+                    type="email" @bind-Value="@user.Email" />
+                <ValidationMessage For="@(() => user.Email)" />
+            </div>
+            <div>
+                <InputText 
+                    id="Password" 
+                    placeholder="Password"
+                    type="password" 
+                    @bind-Value="@user.Password" />
+                <ValidationMessage For="@(() => user.Password)" />
+            </div>
+            <button type="submit">Login</button>
+        </EditForm>
     </main>
 </div>
 
 @code {
+    private UserModel user = new UserModel();
+
+    private void HandleUserSubmit()
+    {
+        Console.WriteLine(user.Name);
+        Console.WriteLine(user.Email);
+        Console.WriteLine(user.Password);
+    }
 }
