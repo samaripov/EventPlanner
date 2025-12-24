@@ -817,7 +817,6 @@
 /home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.EventPlanner.props
 /home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/staticwebassets.pack.json
 /home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/scopedcss/Layout/MainLayout.razor.rz.scp.css
-/home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/scopedcss/Layout/NavMenu.razor.rz.scp.css
 /home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/scopedcss/bundle/EventPlanner.styles.css
 /home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/scopedcss/projectbundle/EventPlanner.bundle.scp.css
 /home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/compressed/ywyt6ez9f4.gz
@@ -1029,3 +1028,4 @@
 /home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/refint/EventPlanner.dll
 /home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/EventPlanner.pdb
 /home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/ref/EventPlanner.dll
+/home/sam/Desktop/Blazor/EventPlanner/PlannerFrontEnd/obj/Debug/net8.0/EventPlanner.sourcelink.json
